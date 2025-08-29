@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROG Flow Z13 (2025) GZ302 | Republic of Gamers | ASUS India</title>
+    <meta name="description" content="Compact is the new impact. The ROG Flow Z13 (2025) features AMD Ryzen AI Max 390 with Radeon 8050S Graphics, unified memory design, and incredible portability.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23dc2626'/><text x='16' y='20' text-anchor='middle' font-family='Arial' font-size='14' font-weight='bold' fill='white'>R</text></svg>">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-logo">
+            <div class="rog-logo">ROG</div>
+            <div class="loading-spinner"></div>
+        </div>
+        <div class="loading-text">Loading Republic of Gamers Experience...</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 40'><rect width='120' height='40' fill='%23dc2626'/><text x='60' y='26' text-anchor='middle' font-family='Orbitron' font-size='16' font-weight='bold' fill='white'>ROG</text></svg>" alt="ROG Logo" class="brand-logo">
+                <span class="product-name">Flow Z13 (2025)</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active" data-section="features">Features</a>
+                <a href="#specs" class="nav-link" data-section="specs">Tech Specs</a>
+                <a href="#awards" class="nav-link" data-section="awards">Awards</a>
+                <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+                <a href="#where-to-buy" class="nav-link" data-section="wtb">Where to buy</a>
+                <a href="#support" class="nav-link" data-section="support">Support</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="price-display">
+                    <span class="price-current">₹ 199,990.00</span>
+                    <span class="price-original">₹ 239,990.00</span>
+                </div>
+                <button class="btn-notify" onclick="openNotifyModal()">Notify Me</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <video id="hero-video" class="hero-video" autoplay muted loop>
+                <!-- Video will be loaded via JavaScript for offline capability -->
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-header">
+                <div class="product-logo">
+                    <h1 class="product-title">ROG Flow Z13</h1>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-text">4.7 (41 reviews)</span>
+                    </div>
+                </div>
+                
+                <div class="hero-tagline">
+                    <h2 class="tagline">Compact is the new impact</h2>
+                    <div class="processor-badges">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'><rect width='200' height='60' fill='%23dc2626' rx='5'/><text x='100' y='35' text-anchor='middle' font-family='Arial' font-size='14' font-weight='bold' fill='white'>AMD Ryzen AI Max</text></svg>" alt="AMD Ryzen AI Max" class="processor-badge">
+                        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 40'><rect width='120' height='40' fill='%230078d4' rx='5'/><text x='60' y='26' text-anchor='middle' font-family='Arial' font-size='12' font-weight='bold' fill='white'>Windows 11</text></svg>" alt="Windows 11" class="os-badge">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Features Grid -->
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect width="60" height="60" fill="#dc2626" opacity="0.2" rx="10"/>
+                            <path d="M20 25h20v10H20z" fill="#dc2626"/>
+                            <path d="M15 20h30v5H15zM15 35h30v5H15z" fill="#b91c1c"/>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Powered by Windows 11 Home and AMD Ryzen™ AI Max 390</h3>
+                        <p>16 Zen 5 CPU cores and 32 GPU Compute Units with performance on par with a dedicated GPU.</p>
+                        <a href="#performance" class="feature-link">Read more about Performance ></a>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect width="60" height="60" fill="#dc2626" opacity="0.2" rx="10"/>
+                            <circle cx="30" cy="30" r="15" stroke="#dc2626" stroke-width="3" fill="none"/>
+                            <path d="M25 30l5 5 10-10" stroke="#dc2626" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Unified Quad Channel Memory</h3>
+                        <p>CPU and GPU cores share access to RAM for lower latency and higher performance.</p>
+                        <a href="#performance" class="feature-link">Read more about Performance ></a>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect width="60" height="60" fill="#dc2626" opacity="0.2" rx="10"/>
+                            <rect x="15" y="20" width="30" height="20" rx="3" stroke="#dc2626" stroke-width="2"/>
+                            <text x="30" y="32" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">70Whr</text>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Incredible Portability</h3>
+                        <p>13-inch CNC aluminum chassis with 70Wh battery and support for multiple input styles.</p>
+                        <a href="#control" class="feature-link">Read more about Control ></a>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect width="60" height="60" fill="#dc2626" opacity="0.2" rx="10"/>
+                            <rect x="10" y="15" width="40" height="30" rx="5" stroke="#dc2626" stroke-width="2"/>
+                            <circle cx="30" cy="30" r="8" fill="#dc2626" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3>2.5K 180Hz Nebula Display</h3>
+                        <p>Pantone® validated display with 100% DCI-P3 color space coverage.</p>
+                        <a href="#display" class="feature-link">Read more about Display ></a>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect width="60" height="60" fill="#dc2626" opacity="0.2" rx="10"/>
+                            <path d="M20 35c5-10 15-10 20 0M15 40c7-15 23-15 30 0" stroke="#dc2626" stroke-width="2" fill="none"/>
+                            <circle cx="25" cy="25" r="2" fill="#dc2626"/>
+                            <circle cx="35" cy="25" r="2" fill="#dc2626"/>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Intelligent Cooling</h3>
+                        <p>Stainless steel vapor chamber, liquid metal thermal compound, and 2nd Gen Arc Flow Fans™.</p>
+                        <a href="#thermal" class="feature-link">Read more about Thermal ></a>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect width="60" height="60" fill="#dc2626" opacity="0.2" rx="10"/>
+                            <rect x="10" y="20" width="35" height="25" rx="3" stroke="#dc2626" stroke-width="2"/>
+                            <path d="M45 35l5-5-5-5" stroke="#dc2626" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Command Center & 170° Kickstand</h3>
+                        <p>Quick access to system functions, large touchpad, and adjustable kickstand.</p>
+                        <a href="#control" class="feature-link">Read more about Control ></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll to explore</div>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Section -->
+    <section id="performance" class="performance-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Performance</h2>
+                <h3 class="section-subtitle">Power reimagined</h3>
+                <p class="section-description">
+                    Prepare to dominate the battlefield with the incredible power and flexibility of the AMD Ryzen™ AI Max 390 processor 
+                    with Radeon™ 8050S Graphics and Windows 11 Home. With a performance level typically reserved for desktop systems, 
+                    this next-gen CPU features unified memory design, taking AI to the next level.
+                </p>
+            </div>
+
+            <div class="performance-features">
+                <div class="performance-card" data-aos="fade-right">
+                    <div class="card-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4>Solve everyday challenges with ROG's OMNI AI virtual assistant</h4>
+                </div>
+
+                <div class="performance-card" data-aos="fade-up">
+                    <div class="card-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h4>Game with the power of a full-fledged PC</h4>
+                </div>
+
+                <div class="performance-card" data-aos="fade-left">
+                    <div class="card-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h4>Create with ease, handling larger and more complex media files</h4>
+                </div>
+            </div>
+
+            <!-- Processor Details -->
+            <div class="processor-section" data-aos="fade-up">
+                <div class="processor-content">
+                    <h3>Angelic performance</h3>
+                    <p>
+                        The beating heart of the Flow Z13 is the all new AMD Ryzen™ AI Max 390 processor with Radeon™ 8050S Graphics. 
+                        Combining Zen 5 12 cores CPU with 32 compute units of RDNA 3.5 graphics in a single processor, this incredible 
+                        piece of silicon marries a high-end processor with gaming performance that rivals a dedicated GPU.
+                    </p>
+                    
+                    <div class="tech-badges">
+                        <div class="tech-badge">
+                            <span class="badge-label">AMD Fluid Motion Frames</span>
+                            <span class="badge-desc">Frame generation technology for winning performance</span>
+                        </div>
+                        <div class="tech-badge">
+                            <span class="badge-label">AMD FreeSync™</span>
+                            <span class="badge-desc">Fluid, artifact-free visuals at any framerate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="processor-visual">
+                    <div class="processor-chip">
+                        <div class="chip-core"></div>
+                        <div class="chip-rings"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Memory Section -->
+            <div class="memory-section" data-aos="fade-up">
+                <h3>Unified memory</h3>
+                <p>
+                    The Z13's all-in-one processor allows for a unified memory system. Instead of dedicating memory to the CPU and GPU separately, 
+                    the Z13's large bank of ultra-high speed LPDDR5X 8000MHz quad channel RAM can be reallocated as needed between system RAM and VRAM.
+                </p>
+                
+                <div class="memory-stats">
+                    <div class="stat-item">
+                        <div class="stat-value">32GB</div>
+                        <div class="stat-label">unified memory</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">Quad channel</div>
+                        <div class="stat-label">design</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Improvements -->
+            <div class="tech-improvements">
+                <div class="improvement-grid">
+                    <div class="improvement-item" data-aos="fade-up" data-aos-delay="100">
+                        <h4>Cool under pressure</h4>
+                        <p>Japanese polymer capacitors and ASUS Cooling Power Stage technology for 25% more power density and 10% reduction in power loss.</p>
+                    </div>
+                    
+                    <div class="improvement-item" data-aos="fade-up" data-aos-delay="200">
+                        <h4>Reorganized interior</h4>
+                        <p>15.5% smaller motherboard allows for two larger fans and bigger battery for all-day performance.</p>
+                        <div class="stat-highlight">15.5% smaller</div>
+                    </div>
+                    
+                    <div class="improvement-item" data-aos="fade-up" data-aos-delay="300">
+                        <h4>Snappy storage</h4>
+                        <p>Lightning fast 1TB PCIe Gen 4 NVMe M.2 storage drive. Easily accessible for quick upgrades.</p>
+                    </div>
+                    
+                    <div class="improvement-item" data-aos="fade-up" data-aos-delay="400">
+                        <h4>14-layer PCB</h4>
+                        <p>Ultra-compact design accommodates more components without expanding motherboard dimensions.</p>
+                    </div>
+                    
+                    <div class="improvement-item" data-aos="fade-up" data-aos-delay="500">
+                        <h4>Optimized pathways</h4>
+                        <p>Microvias allow extra thick PCB without losing signal strength or reliability.</p>
+                    </div>
+                    
+                    <div class="improvement-item" data-aos="fade-up" data-aos-delay="600">
+                        <h4>Ultra-efficient power delivery</h4>
+                        <p>14-phase VRM provides precise power control for better efficiency and stability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Section -->
+    <section id="design" class="design-section">
+        <div class="container">
+            <div class="design-showcase">
+                <div class="design-content" data-aos="fade-right">
+                    <h2>Design</h2>
+                    <h3>Stellar design</h3>
+                    <p>The full CNC-milled chassis evokes a retro-futurism design inspired by the golden age of the Space Race.</p>
+                    
+                    <h3>Power you can see</h3>
+                    <p>A semi-transparent case gives you a glimpse of the high-performance components on the motherboard.</p>
+                </div>
+                
+                <div class="design-visual" data-aos="fade-left">
+                    <div class="device-showcase">
+                        <div class="device-frame">
+                            <!-- Device visualization will be handled by CSS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portability Section -->
+    <section id="portability" class="portability-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Portability</h2>
+            
+            <div class="portability-grid">
+                <div class="portability-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3>All-day endurance</h3>
+                    <p>
+                        Portable machines are great, but a small battery can doom even the coolest devices. 
+                        We've outfitted the Flow Z13 with a large 70Wh battery, which gives it up to 10+ hours of battery life.
+                    </p>
+                    <div class="battery-indicator">
+                        <div class="battery-icon">
+                            <div class="battery-level"></div>
+                        </div>
+                        <span>70Wh Battery</span>
+                    </div>
+                </div>
+                
+                <div class="portability-item" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Portability redefined</h3>
+                    <p>
+                        This 13-inch tablet was built to travel. Weighing in at 1.2kg and just 12mm thick, 
+                        the Flow Z13 slips into any bag or backpack with ease.
+                    </p>
+                    <div class="portability-stats">
+                        <div class="stat">
+                            <span class="stat-value">1.2kg</span>
+                            <span class="stat-label">Weight</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">12mm</span>
+                            <span class="stat-label">Thickness</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thermal Section -->
+    <section id="thermal" class="thermal-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Thermal</h2>
+                <p>
+                    Cooling is a key factor in a gaming machine's performance, and the Flow Z13 has quite a few tricks up its sleeve 
+                    to keep it cool under pressure. As a tablet, it benefits from its vertical orientation by having no obstructions 
+                    like a desk over its intake fans, giving it access to unrestricted cool air.
+                </p>
+            </div>
+
+            <div class="thermal-features">
+                <div class="thermal-stats" data-aos="fade-up">
+                    <div class="thermal-stat">
+                        <span class="stat-label">Stainless steel</span>
+                        <span class="stat-desc">Vapor Chamber</span>
+                    </div>
+                    <div class="thermal-stat">
+                        <span class="stat-label">2nd Gen</span>
+                        <span class="stat-desc">Arc Flow Fans</span>
+                    </div>
+                    <div class="thermal-stat">
+                        <span class="stat-label">< 49dB</span>
+                        <span class="stat-desc">noise level under full load</span>
+                    </div>
+                    <div class="thermal-stat">
+                        <span class="stat-label">0.1mm</span>
+                        <span class="stat-desc">Ultra-thin fin</span>
+                    </div>
+                    <div class="thermal-stat">
+                        <span class="stat-label">Liquid Metal</span>
+                        <span class="stat-desc">Thermal compound</span>
+                    </div>
+                </div>
+
+                <div class="thermal-details">
+                    <div class="thermal-item" data-aos="fade-right">
+                        <h3>Cool to the touch</h3>
+                        <p>
+                            The Flow Z13 features a special airflow channel specifically designed for the display. 
+                            This channel diverts air from the fan shroud to help cool the touchscreen.
+                        </p>
+                    </div>
+
+                    <div class="thermal-item" data-aos="fade-left">
+                        <h3>Breathe easy</h3>
+                        <p>
+                            A dust filter above the fan housing helps keep hair and debris out of the machine, 
+                            keeping the Z13's cooling system reliable for years to come.
+                        </p>
+                    </div>
+
+                    <div class="thermal-item" data-aos="fade-right">
+                        <h3>Liquid metal</h3>
+                        <p>
+                            Features Thermal Grizzly's liquid metal thermal compound, which can reduce temperatures 
+                            by up to 13°C compared to traditional thermal pastes.
+                        </p>
+                    </div>
+
+                    <div class="thermal-item" data-aos="fade-left">
+                        <h3>2nd Gen Arc Flow Fans™</h3>
+                        <p>
+                            Inspired by jet engine turbines, a second set of 42 blades sit inside the main 84 blades, 
+                            increasing airflow with every rotation.
+                        </p>
+                    </div>
+
+                    <div class="thermal-item" data-aos="fade-right">
+                        <h3>Vapor Chamber</h3>
+                        <p>
+                            Built from lightweight stainless steel and copper with 55% better coverage of the mainboard 
+                            than the previous model's copper vapor chamber.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Display Section -->
+    <section id="display" class="display-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Display</h2>
+                <h3>Gorgeous visuals</h3>
+                <p>
+                    A gaming display is your window to new worlds, so we spared no expense with the dazzling 13-inch touchscreen 
+                    panel on the Flow Z13. This absolutely gorgeous 2.5K 180Hz display bears our ROG Nebula moniker, ensuring 
+                    that it's one of the very best panels available on the market today.
+                </p>
+            </div>
+
+            <div class="display-specs" data-aos="fade-up">
+                <div class="spec-item">
+                    <div class="spec-value">16:10</div>
+                    <div class="spec-label">Aspect ratio</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">QHD 180Hz</div>
+                    <div class="spec-label">Nebula Display</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">Up to 500 nits</div>
+                    <div class="spec-label">Brightness</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">100%</div>
+                    <div class="spec-label">DCI-P3</div>
+                </div>
+            </div>
+
+            <div class="display-features">
+                <div class="display-feature" data-aos="fade-right">
+                    <h4>Dolby Vision® Technology</h4>
+                    <p>
+                        Scene to scene, frame to frame, Dolby Vision® makes media look better. This technology improves 
+                        on standard HDR 4K video, dynamically adjusting visuals to make every image richer, brighter, and livelier.
+                    </p>
+                </div>
+
+                <div class="display-feature" data-aos="fade-left">
+                    <h4>Pantone® Color Validation</h4>
+                    <p>
+                        Each IPS-level display is factory-calibrated to ensure that colors are accurate to the Pantone® palette. 
+                        Artists, designers, and content creators can add high-quality content to their portfolios.
+                    </p>
+                </div>
+
+                <div class="display-feature" data-aos="fade-right">
+                    <h4>Poetry in motion</h4>
+                    <p>
+                        180Hz refresh rate display with a 3ms response time, giving you smooth motion and crystal clear frames. 
+                        Paired with 2.5K resolution on a 13-inch panel for razor sharp images.
+                    </p>
+                </div>
+
+                <div class="display-feature" data-aos="fade-left">
+                    <h4>Light up your world</h4>
+                    <p>
+                        Featuring a 1500:1 contrast ratio and peak brightness of 500 nits, the Flow Z13's display looks 
+                        spectacular even in well-lit rooms.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Section -->
+    <section id="specs" class="specs-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Tech Specs</h2>
+            <div id="specs-content" class="specs-content">
+                <!-- Specifications will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards" class="awards-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Awards</h2>
+            <div id="awards-content" class="awards-content">
+                <!-- Awards will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Gallery</h2>
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Gallery images will be loaded via JavaScript -->
+            </div>
+        </div>
+
+        <!-- Image Modal -->
+        <div id="image-modal" class="image-modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <img id="modal-image" src="" alt="">
+                <div class="modal-controls">
+                    <button id="prev-image"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-image"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Where to Buy Section -->
+    <section id="where-to-buy" class="wtb-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Where to buy</h2>
+            <div class="wtb-content">
+                <div class="price-section" data-aos="fade-up">
+                    <div class="price-display-large">
+                        <span class="price-label">Price Starting at</span>
+                        <div class="price-values">
+                            <span class="current-price">₹ 199,990.00</span>
+                            <span class="original-price">₹ 239,990.00</span>
+                        </div>
+                        <span class="price-note">The lowest price from 30 days before the promotion</span>
+                    </div>
+                    <button class="btn-notify-large" onclick="openNotifyModal()">Notify Me</button>
+                </div>
+
+                <div class="retailers" data-aos="fade-up">
+                    <h3>Available at</h3>
+                    <div class="retailer-list">
+                        <a href="https://in.store.asus.com/" class="retailer-item" target="_blank">
+                            <span class="retailer-name">ASUS Store</span>
+                            <span class="retailer-desc">Official ASUS Store India</span>
+                        </a>
+                        <a href="#" class="retailer-item" onclick="openNotifyModal(); return false;">
+                            <span class="retailer-name">Amazon India</span>
+                            <span class="retailer-desc">Available soon</span>
+                        </a>
+                        <a href="#" class="retailer-item" onclick="openNotifyModal(); return false;">
+                            <span class="retailer-name">Flipkart</span>
+                            <span class="retailer-desc">Available soon</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="support-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Support</h2>
+            <div class="support-content">
+                <div class="support-grid">
+                    <div class="support-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="support-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h3>Downloads</h3>
+                        <p>Get the latest drivers, software, and firmware updates</p>
+                        <a href="#" class="support-link">View Downloads</a>
+                    </div>
+
+                    <div class="support-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="support-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Manual & Documents</h3>
+                        <p>Access user manuals, quick start guides, and documentation</p>
+                        <a href="#" class="support-link">View Documents</a>
+                    </div>
+
+                    <div class="support-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="support-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Warranty</h3>
+                        <p>Register your product and check warranty status</p>
+                        <a href="#" class="support-link">Check Warranty</a>
+                    </div>
+
+                    <div class="support-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="support-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Contact Support</h3>
+                        <p>Get help from our technical support team</p>
+                        <a href="#" class="support-link">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ROG Flow Z13 (2025)</h4>
+                    <p>Compact is the new impact. Experience the future of portable gaming.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#specs">Tech Specs</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#where-to-buy">Where to buy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#support">Downloads</a></li>
+                        <li><a href="#support">Manual</a></li>
+                        <li><a href="#support">Warranty</a></li>
+                        <li><a href="#support">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>ASUS</h4>
+                    <ul>
+                        <li><a href="https://rog.asus.com/" target="_blank">Republic of Gamers</a></li>
+                        <li><a href="https://www.asus.com/" target="_blank">ASUS Global</a></li>
+                        <li><a href="https://www.asus.com/in/" target="_blank">ASUS India</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 ASUSTeK Computer Inc. All rights reserved. Republic of Gamers and ROG are trademarks of ASUSTeK Computer Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notify Me Modal -->
+    <div id="notify-modal" class="notify-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Get Notified</h3>
+                <span class="close-modal" onclick="closeNotifyModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Stay updated on ROG Flow Z13 (2025) availability and special offers</p>
+                <form id="notify-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" required>
+                            I agree to receive marketing communications from ASUS
+                        </label>
+                    </div>
+                    <button type="submit">Notify Me</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="data/specifications.js"></script>
+    <script src="data/awards.js"></script>
+    <script src="js/offline-media.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- AOS (Animate On Scroll) Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true
+        });
+    </script>
+</body>
+</html>
